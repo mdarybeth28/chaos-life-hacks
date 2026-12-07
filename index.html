@@ -331,6 +331,34 @@
     margin-top: 42px;
   }
   footer a { color: #d6336c; }
+
+  /* CATEGORIES */
+  .cats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+  @media (min-width: 620px) { .cats { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 980px) { .cats { grid-template-columns: repeat(3, 1fr); } }
+  .catcard {
+    border-radius: 16px;
+    padding: 20px 18px;
+    text-decoration: none;
+    color: #4a3b32;
+    display: block;
+    box-shadow: 0 2px 6px rgba(90, 60, 30, 0.07);
+  }
+  .catcard:hover { filter: brightness(0.97); }
+  .catcard .icon { font-size: 32px; }
+  .catcard h3 { font-size: 19px; margin: 8px 0 6px; }
+  .catcard p { font-size: 15px; color: #5d4a3e; }
+  .catcard.peach { background: #ffead9; }
+  .catcard.babyblue { background: #dcefff; }
+  .catcard.mint { background: #dff3e4; }
+  .catcard.butter { background: #fff3c4; }
+  .catcard.softpink { background: #ffe0ea; }
+  h2.cats-h { color: #b03060; font-size: 24px; margin: 10px 0 14px; scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
@@ -362,6 +390,7 @@
     <a href="#finds">Amazon Finds</a>
     <a href="#books">My Book</a>
     <a href="#coloring">Shop</a>
+    <a href="#categories">Hack Categories</a>
     <a href="#posts">Blog</a>
   </div>
 </nav>
@@ -529,6 +558,36 @@
       <a class="btn light" href="posts/first-post.html">Read the post</a>
     </div>
   </section>
+
+  <!-- CATEGORIES -->
+  <h2 class="cats-h" id="categories">Browse the hacks</h2>
+  <div class="cats">
+    <a class="catcard peach" href="categories/kitchen-home-hacks.html">
+      <span class="icon">☕</span>
+      <h3>Kitchen &amp; Home Hacks</h3>
+      <p>Little tricks that save time, money, and frustration.</p>
+    </a>
+    <a class="catcard babyblue" href="categories/cleaning-made-easier.html">
+      <span class="icon">🧽</span>
+      <h3>Cleaning Made Easier</h3>
+      <p>Quick fixes, shortcuts, and cleaning tricks.</p>
+    </a>
+    <a class="catcard mint" href="categories/money-saving-tricks.html">
+      <span class="icon">💵</span>
+      <h3>Money-Saving Tricks</h3>
+      <p>Save on groceries, shopping, bills, and everyday expenses.</p>
+    </a>
+    <a class="catcard butter" href="categories/busy-life-fixes.html">
+      <span class="icon">📋</span>
+      <h3>Busy Life Fixes</h3>
+      <p>Family organization, reminders, and sanity-saving ideas.</p>
+    </a>
+    <a class="catcard softpink" href="categories/things-worth-sharing.html">
+      <span class="icon">🛍️</span>
+      <h3>Things Worth Sharing</h3>
+      <p>Clever products, Amazon finds, and useful discoveries.</p>
+    </a>
+  </div>
 
   <!-- EMAIL SIGNUP -->
   <div class="signup">
